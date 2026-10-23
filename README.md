@@ -1,23 +1,23 @@
-# 🤖 ربات بانک سوالات کنکور
+# 🤖 University Entrance Exam Question Bank Bot
 
-ربات تلگرامی برای دسترسی سریع و آسان به بانک سوالات کنکور — مناسب دانش‌آموزانی که می‌خوان برای کنکور تمرین کنن، بدون نیاز به نصب اپلیکیشن یا مراجعه به سایت جداگانه.
+A Telegram bot that provides quick and easy access to a bank of university entrance exam questions. It is designed for students preparing for entrance exams, allowing them to practice directly through Telegram without installing an additional application or visiting a separate website.
 
-## ✨ ویژگی‌ها
+## ✨ Features
 
-- 📚 دسترسی به بانک سوالات دسته‌بندی‌شده بر اساس درس و مبحث
-- 🎯 حالت تمرین برای آماده‌سازی کنکور
-- 🔀 نمایش تصادفی سوالات
-- 💬 رابط کاربری ساده و کاملاً مبتنی بر چت تلگرام
-- ⚡ سبک، سریع و بدون نیاز به نصب اضافی
+- 📚 Access to categorized question banks organized by subject and topic
+- 🎯 Practice mode for university entrance exam preparation
+- 🔀 Random question selection
+- 💬 Simple, chat-based interface entirely within Telegram
+- ⚡ Lightweight, fast, and requires no additional application installation
 
-## 🚀 شروع سریع
+## 🚀 Quick Start
 
-### پیش‌نیازها
+### Prerequisites
 
 - Python 3
-- یک توکن ربات تلگرام (از [@BotFather](https://t.me/BotFather) بگیر)
+- A Telegram bot token (obtain one from [@BotFather](https://t.me/BotFather))
 
-### نصب
+### Installation
 
 ```bash
 git clone https://github.com/USERNAME/REPO_NAME.git
@@ -25,43 +25,42 @@ cd REPO_NAME
 pip install -r requirements.txt
 ```
 
-### تنظیمات
+### Configuration
 
-توکن ربات رو در یک فایل `.env` قرار بده:
+Add your bot token to a `.env` file:
 
-```
+```env
 BOT_TOKEN=your_telegram_bot_token_here
 ```
 
-### اجرا
+### Run the Bot
 
 ```bash
 python bot.py
 ```
 
-## 📖 نحوه استفاده
+## 📖 How to Use
 
-1. ربات رو در تلگرام پیدا کن: [@YourBotUsername](https://t.me/YourBotUsername)
-2. دستور `/start` رو بزن
-3. درس یا مبحث موردنظرت رو انتخاب کن
-4. شروع کن به تمرین سوالات!
+1. Find the bot on Telegram: [@YourBotUsername](https://t.me/YourBotUsername)
+2. Send the `/start` command.
+3. Select your desired subject or topic.
+4. Start practicing questions!
 
-## 🗂 ساختار پروژه
+## 🗂 Project Structure
 
-```
-├── bot.py               # فایل اصلی اجرای ربات
-├── questions/           # بانک سوالات (بر اساس درس دسته‌بندی شده)
-├── handlers/            # هندلرهای مربوط به دستورات و پیام‌ها
-├── requirements.txt      # وابستگی‌های پروژه
+```text
+├── bot.py                # Main bot entry point
+├── questions/            # Question bank organized by subject
+├── handlers/             # Command and message handlers
+├── requirements.txt      # Project dependencies
 └── README.md
 ```
 
-## 🤝 مشارکت
+## 🤝 Contributing
 
-اگه می‌خوای به این پروژه کمک کنی:
+Contributions are welcome! To contribute to this project:
 
-1. ریپازیتوری رو Fork کن
-2. یک برنچ جدید بساز (`git checkout -b feature/my-feature`)
-3. تغییراتت رو Commit کن
-4. یک Pull Request بفرست
-
+1. Fork the repository.
+2. Create a new branch (`git checkout -b feature/my-feature`).
+3. Commit your changes.
+4. Submit a Pull Request.
